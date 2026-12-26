@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: Spielzeit
+## Notes: Zeigt die gesamte Spielzeit dieses Charakters. Befehl: /sz
+## Version: 1.0
+## SavedVariablesPerCharacter: SpielzeitDB
+
+Spielzeit.lua
